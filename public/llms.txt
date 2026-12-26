@@ -1,0 +1,22 @@
+# TRON Meta
+
+> TRON Meta (tronmeta.site) is an independent online multi-asset trading platform. It is NOT affiliated with, endorsed by, or associated with the TRON DAO, TRON Foundation, or Justin Sun.
+
+## What the platform offers
+- Crypto spot trading (buy/sell with USDT)
+- Real-time forex, stock and metals market pages with TradingView charts
+- Short-term binary-style trades; OTC markets are anchored to real market prices, every user sees the same chart, and trades settle at the price shown at expiry
+- Automated AI trading tools and investment plans
+- USDT deposits and withdrawals, protected by a separate withdrawal password
+- Identity verification (KYC) for account protection
+
+## Risk
+Trading involves substantial risk of loss. Returns are not guaranteed. Past performance is not indicative of future results.
+
+## Key pages
+- [Security & Transparency](https://tronmeta.site/transparency)
+- [Risk Disclosure](https://tronmeta.site/risk-disclosure)
+- [Terms of Service](https://tronmeta.site/terms-of-service)
+- [Privacy Policy](https://tronmeta.site/privacy-policy)
+- [FAQ](https://tronmeta.site/faq)
+- [Contact](https://tronmeta.site/contact-us)

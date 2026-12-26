@@ -1,0 +1,15 @@
+{
+  "name": "tron-meta",
+  "short_name": "TRON Meta",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#181818",
+  "icons": [
+    {
+      "src": "/lovable-uploads/tron-logo-red.png",
+      "sizes": "816x816",
+      "type": "image/png"
+    }
+  ]
+}

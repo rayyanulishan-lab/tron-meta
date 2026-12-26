@@ -1,0 +1,1359 @@
+/* font import moved to index.html */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    /* TRON DAO Red Theme (black + red) */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+    
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 95%;
+    
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 95%;
+    
+    --primary: 348 100% 50%;
+    --primary-foreground: 0 0% 98%;
+    
+    --secondary: 0 0% 70%;
+    --secondary-foreground: 0 0% 10%;
+    
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 348 80% 60%;
+    --accent-foreground: 0 0% 98%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 98%;
+
+    /* Professional exchange accents */
+    --trade-buy: 163 58% 42%;
+    --trade-buy-foreground: 168 40% 6%;
+    --trade-sell: 350 68% 54%;
+    --trade-sell-foreground: 0 0% 98%;
+
+    /* Restrained identity verification palette */
+    --kyc-background: 0 0% 5%;
+    --kyc-panel: 0 0% 9%;
+    --kyc-border: 348 24% 20%;
+    --kyc-foreground: 0 0% 76%;
+    --kyc-heading: 0 0% 97%;
+    --kyc-muted: 0 0% 60%;
+    --kyc-accent: 348 60% 58%;
+    --kyc-success: 157 44% 48%;
+    --kyc-action: 348 90% 50%;
+    --kyc-action-foreground: 0 0% 98%;
+    --kyc-shadow: 0 0% 2%;
+    
+    --border: 348 30% 20%;
+    --input: 0 0% 8%;
+    --ring: 348 100% 50%;
+
+    
+    /* Brand variants */
+    --binance: 50 100% 50%; /* Binance yellow */
+    --binance-foreground: 220 20% 3%; /* Dark text on yellow */
+    
+    --radius: 0.5rem;
+    
+    /* TRON DAO Red Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(348, 100%, 50%), hsl(0, 80%, 45%));
+    --gradient-secondary: linear-gradient(180deg, hsl(0, 0%, 4%), hsl(0, 0%, 10%));
+    --gradient-red: linear-gradient(90deg, 
+      hsl(348, 100%, 50%) 0%, 
+      hsl(355, 90%, 55%) 25%, 
+      hsl(0, 85%, 50%) 50%, 
+      hsl(10, 90%, 55%) 75%, 
+      hsl(348, 100%, 50%) 100%);
+    
+    /* TRON DAO Red Shadows */
+    --shadow-red: 0 0 20px hsl(348, 100%, 50%, 0.4);
+    --shadow-red-intense: 0 0 20px hsl(348, 100%, 50%, 0.6);
+    --shadow-glow: 0 0 40px hsl(348, 100%, 50%, 0.25);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Red glow effect for logo hover */
+    --drop-shadow-red-glow: drop-shadow(0 0 8px hsl(var(--primary) / 0.6));
+  }
+
+
+  .light {
+    color-scheme: light;
+    /* Soft cream light theme (warm, low-glare) */
+    --background: 36 38% 96%;
+    --foreground: 20 14% 16%;
+
+    --card: 38 44% 98%;
+    --card-foreground: 20 14% 16%;
+
+    --popover: 38 44% 98%;
+    --popover-foreground: 20 14% 16%;
+
+    --primary: 348 74% 44%;
+    --primary-foreground: 40 60% 98%;
+
+    --secondary: 34 30% 91%;
+    --secondary-foreground: 20 14% 20%;
+
+    --muted: 34 28% 92%;
+    --muted-foreground: 24 10% 42%;
+
+    --accent: 348 60% 50%;
+    --accent-foreground: 40 60% 98%;
+
+    --destructive: 0 65% 46%;
+    --destructive-foreground: 40 60% 98%;
+
+    --success: 152 44% 32%;
+    --success-foreground: 40 60% 98%;
+
+    --trade-buy: 163 46% 32%;
+    --trade-buy-foreground: 40 60% 98%;
+    --trade-sell: 350 58% 46%;
+    --trade-sell-foreground: 40 60% 98%;
+
+    --kyc-background: 36 38% 96%;
+    --kyc-panel: 38 44% 98%;
+    --kyc-border: 30 22% 86%;
+    --kyc-foreground: 22 10% 32%;
+    --kyc-heading: 20 14% 16%;
+    --kyc-muted: 24 10% 45%;
+    --kyc-accent: 348 58% 46%;
+    --kyc-success: 152 44% 32%;
+    --kyc-action: 348 74% 44%;
+    --kyc-action-foreground: 40 60% 98%;
+    --kyc-shadow: 28 20% 74%;
+
+    --border: 30 22% 86%;
+    --input: 34 30% 93%;
+    --ring: 348 74% 44%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(348, 72%, 46%), hsl(0, 62%, 40%));
+    --gradient-secondary: linear-gradient(180deg, hsl(38, 44%, 98%), hsl(34, 32%, 93%));
+    --gradient-red: linear-gradient(90deg,
+      hsl(348, 70%, 46%) 0%,
+      hsl(0, 62%, 42%) 50%,
+      hsl(348, 70%, 46%) 100%);
+    --shadow-red: 0 8px 24px hsl(20, 30%, 40%, 0.12);
+    --shadow-red-intense: 0 10px 30px hsl(348, 60%, 40%, 0.18);
+    --shadow-glow: 0 12px 36px hsl(28, 30%, 45%, 0.14);
+    --drop-shadow-red-glow: drop-shadow(0 4px 8px hsl(var(--primary) / 0.2));
+
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-image: 
+      radial-gradient(circle at 20% 50%, hsl(348, 100%, 50%, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, hsl(0, 80%, 45%, 0.045) 0%, transparent 50%),
+      radial-gradient(circle at 40% 80%, hsl(355, 90%, 55%, 0.03) 0%, transparent 50%);
+
+  }
+
+  .light body {
+    background-color: hsl(36 38% 96%);
+    background-image:
+      radial-gradient(circle at 20% 20%, hsl(30 45% 88% / 0.65) 0%, transparent 48%),
+      radial-gradient(circle at 85% 70%, hsl(var(--primary) / 0.05) 0%, transparent 45%);
+  }
+}
+
+@layer components {
+  .text-gradient {
+    background: var(--gradient-red);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 200%;
+    animation: gradient-shift 3s ease-in-out infinite;
+  }
+  
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .bg-gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .shadow-red {
+    box-shadow: var(--shadow-red);
+  }
+  
+  .shadow-red-intense {
+    box-shadow: var(--shadow-red-intense);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .border-red {
+    border-color: hsl(var(--primary));
+    box-shadow: 0 0 10px hsl(var(--primary), 0.3);
+  }
+  
+  .card-red {
+    @apply bg-card border border-red rounded-lg p-6 shadow-red backdrop-blur-sm;
+    background: linear-gradient(135deg, 
+      hsl(var(--card)) 0%, 
+      hsl(var(--card)) 50%, 
+      hsl(var(--muted)) 100%);
+  }
+  
+  .btn-red {
+    @apply bg-primary text-primary-foreground font-semibold px-6 py-3 rounded-lg;
+    @apply transition-all duration-300 hover:shadow-glow hover:scale-105;
+    background: var(--gradient-primary);
+  }
+  
+  .btn-red:hover {
+    background: var(--gradient-red);
+    animation: gradient-shift 2s ease-in-out infinite;
+  }
+  
+  .btn-binance {
+    @apply font-semibold px-6 py-3 rounded-lg transition-all duration-300 w-full;
+    background-color: hsl(var(--binance));
+    color: hsl(var(--binance-foreground));
+    box-shadow: 0 0 16px hsl(50 100% 50% / 0.25);
+  }
+  .btn-binance:hover {
+    background-color: hsl(48 100% 47%);
+    box-shadow: 0 0 22px hsl(50 100% 50% / 0.35);
+    transform: translateY(-1px);
+  }
+  
+  .input-red {
+    @apply bg-input border border-border rounded-lg px-4 py-2;
+    @apply focus:border-primary focus:shadow-red focus:outline-none;
+    @apply transition-all duration-300;
+  }
+  
+  .grid-lines {
+    background-image: 
+      linear-gradient(hsl(256, 40%, 60%, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(256, 40%, 60%, 0.07) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .drop-shadow-red-glow {
+    filter: var(--drop-shadow-red-glow);
+  }
+
+  .market-panel {
+    @apply rounded-2xl border border-white/10 bg-black;
+    box-shadow: 0 12px 32px hsl(0 0% 0% / 0.24);
+  }
+
+  .light .market-panel {
+    background-color: hsl(var(--card));
+    box-shadow: 0 12px 32px hsl(258 24% 28% / 0.12);
+  }
+
+  .market-row-glow {
+    contain: layout paint style;
+    transition: background-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .market-row-glow:hover {
+    background: linear-gradient(90deg, hsl(0 0% 100% / 0.05), transparent 78%);
+    box-shadow: inset 0 0 0 1px hsl(0 0% 100% / 0.05);
+  }
+
+  .market-list {
+    content-visibility: auto;
+    contain-intrinsic-size: 4600px;
+  }
+
+  .market-pill-up {
+    color: hsl(var(--success));
+    background-color: hsl(var(--success) / 0.16);
+    box-shadow: inset 0 0 0 1px hsl(var(--success) / 0.18);
+  }
+
+  .market-pill-down {
+    color: hsl(var(--destructive));
+    background-color: hsl(var(--destructive) / 0.16);
+    box-shadow: inset 0 0 0 1px hsl(var(--destructive) / 0.18);
+  }
+
+  .market-chart-timeframe {
+    @apply rounded-full border border-border/60 bg-background/50 px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors;
+  }
+
+  .market-chart-timeframe:hover {
+    color: hsl(var(--foreground));
+    border-color: hsl(var(--primary) / 0.35);
+  }
+
+  .market-chart-timeframe-active {
+    @apply rounded-full px-3 py-1.5 text-xs font-semibold;
+    color: hsl(var(--primary-foreground));
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.95), hsl(var(--accent) / 0.82));
+    box-shadow: 0 0 18px hsl(var(--primary) / 0.24);
+  }
+
+  .market-ma-7 {
+    color: hsl(var(--binance));
+  }
+
+  .market-ma-14 {
+    color: hsl(var(--secondary));
+  }
+
+  .market-ma-28 {
+    color: hsl(var(--accent));
+  }
+
+  .market-detail-hero {
+    @apply rounded-[1.75rem] border border-border/60 bg-card/90 p-4 backdrop-blur-xl sm:p-5;
+    box-shadow: 0 0 0 1px hsl(var(--accent) / 0.05), 0 22px 60px hsl(0 0% 0% / 0.4);
+  }
+
+  .market-detail-tabs {
+    @apply flex flex-wrap items-center gap-5 border-b border-border/40 pb-3 text-sm;
+  }
+
+  .market-detail-tab {
+    color: hsl(var(--muted-foreground));
+  }
+
+  .market-detail-tab-active {
+    @apply border-b-2 border-primary pb-2 font-semibold;
+    color: hsl(var(--foreground));
+  }
+
+  .market-detail-icon-button {
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-border/60 bg-card/70 text-foreground transition-colors;
+  }
+
+  .market-detail-icon-button:hover {
+    border-color: hsl(var(--primary) / 0.45);
+    background-color: hsl(var(--muted) / 0.7);
+  }
+
+  .market-detail-mini-stat {
+    @apply rounded-2xl border border-border/60 bg-background/40 p-3;
+  }
+
+  .market-detail-mini-value {
+    @apply mt-1 text-sm font-semibold text-foreground;
+  }
+
+  .market-detail-stat-card {
+    @apply rounded-2xl border border-border/60 bg-card/80 p-4 backdrop-blur-sm;
+    box-shadow: inset 0 0 0 1px hsl(var(--primary) / 0.04);
+  }
+
+  .market-detail-stat-label {
+    @apply text-[11px] uppercase tracking-[0.18em] text-muted-foreground;
+  }
+
+  .market-detail-stat-value {
+    @apply mt-2 text-sm font-semibold text-foreground sm:text-base;
+  }
+
+  .market-trade-bar {
+    @apply fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-border/60 bg-background/95 p-4 backdrop-blur-xl xl:static xl:border-t-0 xl:bg-transparent xl:p-0;
+  }
+
+  .market-trade-buy-button {
+    @apply h-12 flex-1 rounded-2xl border-0 text-sm font-bold;
+    background: linear-gradient(135deg, hsl(var(--success) / 0.95), hsl(var(--success) / 0.78));
+    color: hsl(var(--success-foreground));
+    box-shadow: 0 0 24px hsl(var(--success) / 0.18);
+  }
+
+  .market-trade-buy-button:hover {
+    background: linear-gradient(135deg, hsl(var(--success)), hsl(var(--success) / 0.82));
+  }
+
+  .market-trade-sell-button {
+    @apply h-12 flex-1 rounded-2xl border text-sm font-bold;
+    border-color: hsl(var(--destructive) / 0.35);
+    color: hsl(var(--destructive));
+    background: linear-gradient(135deg, hsl(var(--destructive) / 0.18), hsl(var(--destructive) / 0.08));
+    box-shadow: 0 0 24px hsl(var(--destructive) / 0.1);
+  }
+
+  .market-trade-sell-button:hover {
+    background: linear-gradient(135deg, hsl(var(--destructive) / 0.22), hsl(var(--destructive) / 0.12));
+    color: hsl(var(--destructive));
+  }
+
+  /* Golden Theme Classes for Premium Investment UI */
+  .card-golden {
+    @apply bg-card border border-primary/20 rounded-lg p-6 shadow-red backdrop-blur-sm transition-all duration-300;
+    background: linear-gradient(135deg, 
+      hsl(var(--card)) 0%, 
+      hsl(var(--card)) 50%, 
+      hsl(var(--muted)) 100%);
+    animation: fade-in-scale 0.6s ease-out;
+  }
+
+  .card-golden:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 48px rgba(255, 215, 0, 0.25), 0 0 0 1px rgba(255, 215, 0, 0.2);
+  }
+
+  .btn-golden-claim {
+    @apply font-bold px-6 py-3 rounded-lg transition-all duration-300 !important;
+    background: rgba(34, 197, 94, 0.15) !important;
+    color: #22c55e !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+    box-shadow: 0 0 8px rgba(34, 197, 94, 0.2) !important;
+  }
+
+  .btn-golden-claim:hover {
+    background: rgba(34, 197, 94, 0.2) !important;
+    border: 1px solid rgba(34, 197, 94, 0.4) !important;
+    box-shadow: 0 0 12px rgba(34, 197, 94, 0.4) !important;
+    transform: scale(1.02) !important;
+  }
+
+  .btn-golden-outline {
+    @apply font-bold px-4 py-2 rounded-lg transition-all duration-300 !important;
+    background: linear-gradient(45deg, #FFD700, #FFB700) !important;
+    background-size: 300% 300% !important;
+    color: #000 !important;
+    border: 2px solid #FFD700 !important;
+    box-shadow: 0 2px 8px rgba(255, 215, 0, 0.2) !important;
+    animation: gradient-shift-golden 2s ease infinite !important;
+  }
+
+  .btn-golden-outline:hover {
+    background: linear-gradient(45deg, #FFE55C, #FFD700) !important;
+    border: 2px solid #FFE55C !important;
+    box-shadow: 0 4px 16px rgba(255, 215, 0, 0.4) !important;
+    transform: scale(1.05) !important;
+  }
+
+  .btn-black-golden {
+    @apply font-bold px-4 py-2 rounded-lg transition-all duration-300 !important;
+    background: #000000 !important;
+    border: 2px solid #333333 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+  }
+
+  .btn-black-golden:hover {
+    background: #111111 !important;
+    border: 2px solid #444444 !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5) !important;
+    transform: scale(1.05) !important;
+  }
+
+  .btn-black-golden .red-white-text {
+    background: linear-gradient(90deg, hsl(257, 40%, 42%) 0%, #FFFFFF 30%, hsl(257, 40%, 42%) 50%, #FFFFFF 70%, hsl(257, 40%, 42%) 100%);
+    background-size: 200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: redWhiteSlide 8s ease-in-out infinite;
+  }
+
+  .btn-withdraw-animated {
+    @apply font-bold px-4 py-2 rounded-lg transition-all duration-300 !important;
+    background: linear-gradient(90deg, hsl(258, 32%, 26%) 0%, hsl(258, 36%, 35%) 30%, hsl(256, 42%, 48%) 50%, hsl(258, 36%, 35%) 70%, hsl(258, 32%, 26%) 100%) !important;
+    background-size: 300% 300% !important;
+    color: #FFFFFF !important;
+    border: 2px solid hsl(258, 34%, 30%) !important;
+    box-shadow: 0 2px 12px hsl(257, 40%, 45%, 0.4) !important;
+    animation: darkRedSlide 8s ease-in-out infinite !important;
+  }
+
+  .btn-withdraw-animated:hover {
+    background: linear-gradient(90deg, hsl(258, 34%, 30%) 0%, hsl(257, 40%, 42%) 30%, hsl(256, 46%, 58%) 50%, hsl(257, 40%, 42%) 70%, hsl(258, 34%, 30%) 100%) !important;
+    border: 2px solid hsl(258, 36%, 35%) !important;
+    box-shadow: 0 4px 20px hsl(256, 44%, 52%, 0.6) !important;
+    transform: scale(1.05) !important;
+    animation: darkRedSlide 4s ease-in-out infinite !important;
+  }
+
+  .text-red-white {
+    background: linear-gradient(90deg, hsl(257, 40%, 42%) 0%, #FFFFFF 30%, hsl(257, 40%, 42%) 50%, #FFFFFF 70%, hsl(257, 40%, 42%) 100%);
+    background-size: 200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    animation: redWhiteSlide 8s ease-in-out infinite;
+  }
+
+  .text-premium-white {
+    color: #FFFFFF;
+  }
+
+  .text-premium-gray {
+    color: #B0B0B0;
+  }
+
+  .badge-golden-active {
+    @apply px-3 py-1 rounded-full text-xs font-bold;
+    background: rgba(34, 197, 94, 0.15);
+    color: #22c55e;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    box-shadow: 0 0 12px rgba(34, 197, 94, 0.3);
+    animation: badge-glow 2s infinite;
+  }
+
+  .badge-golden-paused {
+    @apply px-3 py-1 rounded-full text-xs font-bold;
+    background: rgba(255, 215, 0, 0.15);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.3);
+    animation: badge-glow 2s infinite;
+    background: linear-gradient(90deg, #FFD700 0%, #FFED4E 30%, #FFF700 50%, #FFED4E 70%, #FFD700 100%);
+    background-size: 200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: goldenSlide 2s ease-in-out infinite;
+  }
+
+  .timer-red-white-pulse {
+    background: linear-gradient(90deg, hsl(257, 40%, 42%) 0%, #FFFFFF 30%, hsl(257, 40%, 42%) 50%, #FFFFFF 70%, hsl(257, 40%, 42%) 100%);
+    background-size: 200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: redWhiteSlide 8s ease-in-out infinite;
+  }
+
+  /* Investment Plans Premium Styling */
+  .investment-plans-container {
+    @apply bg-card border border-primary/20 rounded-lg p-6 shadow-red backdrop-blur-sm;
+    background: linear-gradient(135deg, 
+      hsl(var(--card)) 0%, 
+      hsl(var(--card)) 50%, 
+      hsl(var(--muted)) 100%);
+  }
+
+  .investment-plan-card-starter {
+    @apply transition-all duration-300;
+    background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);
+    border: 2px solid hsl(var(--primary) / 0.2);
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 16px rgba(255, 215, 0, 0.15);
+  }
+
+  .investment-plan-card-starter:hover {
+    box-shadow: 0 6px 24px rgba(255, 215, 0, 0.3);
+    transform: translateY(-2px);
+  }
+
+  .investment-plan-card-premium {
+    @apply transition-all duration-300;
+    background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);
+    border: 2px solid hsl(var(--primary) / 0.2);
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 16px rgba(192, 192, 192, 0.15);
+  }
+
+  .investment-plan-card-premium:hover {
+    box-shadow: 0 6px 24px rgba(192, 192, 192, 0.3);
+    transform: translateY(-2px);
+  }
+
+  .investment-plan-card-vip {
+    @apply transition-all duration-300;
+    background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 16px;
+    background-image: 
+      linear-gradient(135deg, #1a1a1a 0%, #111 100%),
+      linear-gradient(90deg, hsl(var(--primary) / 0.4), hsl(var(--primary) / 0.6), hsl(var(--primary) / 0.4));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 4px 16px rgba(255, 215, 0, 0.15);
+    animation: shimmer-border 3s linear infinite;
+  }
+
+  .investment-plan-card-vip:hover {
+    box-shadow: 0 6px 24px rgba(255, 215, 0, 0.3);
+    transform: translateY(-2px);
+  }
+
+  .btn-invest-active {
+    @apply font-bold px-4 py-2 rounded-lg transition-all duration-300 w-full !important;
+    background: linear-gradient(270deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4, #FECA57, #FF9FF3) !important;
+    background-size: 600% 600% !important;
+    color: #FFFFFF !important;
+    border: 2px solid transparent !important;
+    box-shadow: 0 2px 12px rgba(255, 107, 107, 0.4) !important;
+    animation: rainbow-shift 4s ease-in-out infinite !important;
+  }
+
+  .btn-invest-active:hover {
+    box-shadow: 0 4px 20px rgba(255, 107, 107, 0.6) !important;
+    transform: scale(1.05) !important;
+    animation: rainbow-shift 2s ease-in-out infinite !important;
+  }
+
+  .btn-invest-disabled {
+    @apply font-bold px-4 py-2 rounded-lg w-full !important;
+    background: linear-gradient(45deg, #2F4F4F, #483D8B, #191970) !important;
+    background-size: 300% 300% !important;
+    color: #B0B0B0 !important;
+    border: 2px solid transparent !important;
+    cursor: not-allowed !important;
+    opacity: 0.7 !important;
+    animation: gradient-shift-muted 4s ease infinite !important;
+  }
+
+  .plan-price-golden {
+    color: #FFD700;
+    font-weight: bold;
+  }
+
+  .plan-profit-green {
+    color: #00FF7F;
+    font-weight: 600;
+  }
+
+  .plan-info-gray {
+    color: #B0B0B0;
+  }
+
+  /* Legacy neon classes for existing components */
+  .card-neon {
+    @apply bg-card border border-primary/20 rounded-lg p-6 shadow-red backdrop-blur-sm;
+    background: linear-gradient(135deg, 
+      hsl(var(--card)) 0%, 
+      hsl(var(--card)) 50%, 
+      hsl(var(--muted)) 100%);
+  }
+
+  .btn-neon {
+    @apply bg-primary text-primary-foreground font-semibold px-6 py-3 rounded-lg;
+    @apply transition-all duration-300 hover:shadow-glow hover:scale-105;
+    background: var(--gradient-primary);
+  }
+
+  /* Scroll-triggered animations */
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .animate-on-scroll.animate-fade-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Mobile text optimizations */
+  @media (max-width: 640px) {
+    .text-responsive {
+      word-break: break-word;
+      overflow-wrap: break-word;
+      hyphens: auto;
+    }
+    
+    .card-content-mobile {
+      padding: 1rem;
+    }
+    
+    .text-container-mobile {
+      line-height: 1.4;
+      max-width: 100%;
+    }
+  }
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.marquee-paused:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fade-in-scale {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes badge-glow {
+  0%, 100% {
+    box-shadow: 0 0 6px rgba(255, 215, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
+  }
+}
+
+@keyframes shimmer-border {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rainbow-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 25% 75%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  75% {
+    background-position: 75% 25%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes gradient-shift-colorful {
+  0% {
+    background-position: 0% 50%;
+  }
+  33% {
+    background-position: 50% 100%;
+  }
+  66% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes gradient-shift-green {
+  0% {
+    background-position: 0% 50%;
+  }
+  33% {
+    background-position: 50% 100%;
+  }
+  66% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, hsl(var(--primary)), hsl(var(--secondary)));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, hsl(var(--accent)), hsl(var(--primary)));
+}
+
+@keyframes redDotMove {
+  0% {
+    transform: translate(-15px, -8px);
+    opacity: 1;
+  }
+  25% {
+    transform: translate(15px, -8px);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translate(15px, 8px);
+    opacity: 1;
+  }
+  75% {
+    transform: translate(-15px, 8px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(-15px, -8px);
+    opacity: 1;
+  }
+}
+
+@keyframes bubbleFloat1 {
+  0% {
+    transform: translate(-10px, 5px) scale(1);
+    opacity: 0.8;
+  }
+  25% {
+    transform: translate(8px, -8px) scale(1.2);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(12px, 6px) scale(0.8);
+    opacity: 0.6;
+  }
+  75% {
+    transform: translate(-6px, -4px) scale(1.1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-10px, 5px) scale(1);
+    opacity: 0.8;
+  }
+}
+
+@keyframes bubbleFloat2 {
+  0% {
+    transform: translate(8px, -6px) scale(0.8);
+    opacity: 0.6;
+  }
+  30% {
+    transform: translate(-12px, 4px) scale(1.3);
+    opacity: 0.8;
+  }
+  60% {
+    transform: translate(6px, 8px) scale(0.9);
+    opacity: 0.4;
+  }
+  85% {
+    transform: translate(-8px, -6px) scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(8px, -6px) scale(0.8);
+    opacity: 0.6;
+  }
+}
+
+@keyframes bubbleFloat3 {
+  0% {
+    transform: translate(5px, 4px) scale(1.2);
+    opacity: 0.4;
+  }
+  20% {
+    transform: translate(-15px, -2px) scale(0.7);
+    opacity: 0.6;
+  }
+  45% {
+    transform: translate(10px, -10px) scale(1.4);
+    opacity: 0.3;
+  }
+  70% {
+    transform: translate(-8px, 6px) scale(0.9);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate(5px, 4px) scale(1.2);
+    opacity: 0.4;
+  }
+}
+
+@keyframes bubbleFloat4 {
+  0% {
+    transform: translate(-8px, -5px) scale(0.9);
+    opacity: 0.7;
+  }
+  35% {
+    transform: translate(12px, 3px) scale(1.1);
+    opacity: 0.9;
+  }
+  65% {
+    transform: translate(-4px, 7px) scale(0.6);
+    opacity: 0.5;
+  }
+  90% {
+    transform: translate(6px, -8px) scale(1.3);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(-8px, -5px) scale(0.9);
+    opacity: 0.7;
+  }
+}
+
+@keyframes textSlide {
+  0% {
+    background-position: -200% 0;
+  }
+  50% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes redWhiteSlide {
+  0% {
+    background-position: -200% 0;
+  }
+  50% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes darkRedSlide {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes goldenShining {
+  0% {
+    background-position: -200% 0;
+  }
+  50% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes bluePurpleSlide {
+  0% {
+    background-position: -200% 0;
+  }
+  50% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.balance-golden-shine {
+  background: linear-gradient(90deg, #FFD700 0%, #FFED4E 25%, #FFF700 50%, #FFED4E 75%, #FFD700 100%);
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldenShining 3s ease-in-out infinite;
+  font-weight: bold;
+}
+
+.bot-trades-icon {
+  background: linear-gradient(90deg, #1e3a8a 0%, #6366f1 25%, #a855f7 50%, #6366f1 75%, #1e3a8a 100%);
+  background-size: 200% 100%;
+  -webkit-mask: currentColor;
+  mask: currentColor;
+  animation: bluePurpleSlide 4s ease-in-out infinite;
+}
+
+/* AI Bot Trading Theme */
+@keyframes aiGlow {
+  0% {
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.3), 0 0 20px rgba(147, 51, 234, 0.2);
+    border-color: rgba(59, 130, 246, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(147, 51, 234, 0.4), 0 0 25px rgba(59, 130, 246, 0.3);
+    border-color: rgba(147, 51, 234, 0.5);
+  }
+  100% {
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.3), 0 0 20px rgba(147, 51, 234, 0.2);
+    border-color: rgba(59, 130, 246, 0.4);
+  }
+}
+
+@keyframes roboticPulse {
+  0% {
+    background-position: -200% 0;
+    opacity: 0.8;
+  }
+  50% {
+    background-position: 200% 0;
+    opacity: 1;
+  }
+  100% {
+    background-position: -200% 0;
+    opacity: 0.8;
+  }
+}
+
+@keyframes dataFlow {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.ai-bot-card {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.9) 50%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  overflow: hidden;
+  animation: aiGlow 8s ease-in-out infinite;
+}
+
+.ai-bot-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), rgba(147, 51, 234, 0.1), transparent);
+  animation: dataFlow 10s linear infinite;
+}
+
+.ai-bot-header {
+  background: linear-gradient(90deg, #1e3a8a 0%, #3b82f6 25%, #8b5cf6 50%, #3b82f6 75%, #1e3a8a 100%);
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: roboticPulse 6s ease-in-out infinite;
+  font-weight: bold;
+}
+
+.ai-select-trigger {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.2) 0%, rgba(59, 130, 246, 0.1) 50%, rgba(139, 92, 246, 0.2) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+.ai-select-trigger:hover {
+  border-color: rgba(147, 51, 234, 0.5);
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.2);
+}
+
+.ai-coin-card {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.15) 0%, rgba(59, 130, 246, 0.1) 50%, rgba(139, 92, 246, 0.15) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  transition: all 0.3s ease;
+}
+
+.ai-coin-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.15);
+  border-color: rgba(147, 51, 234, 0.3);
+}
+
+.ai-input {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.1) 0%, rgba(59, 130, 246, 0.05) 50%, rgba(139, 92, 246, 0.1) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+.ai-input:focus {
+  border-color: rgba(147, 51, 234, 0.5);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.15);
+}
+
+.ai-execute-btn {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 25%, #8b5cf6 50%, #3b82f6 75%, #1e3a8a 100%);
+  background-size: 200% 100%;
+  border: none;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  animation: roboticPulse 8s ease-in-out infinite;
+}
+
+.ai-execute-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3), 0 0 15px rgba(147, 51, 234, 0.2);
+}
+
+.ai-execute-btn:disabled {
+  opacity: 0.5;
+  animation: none;
+}
+
+.price-positive {
+  color: #10b981 !important;
+}
+
+.price-negative {
+  color: #ef4444 !important;
+}
+
+.badge-positive {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: #10b981 !important;
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+
+/* My AI Trades AI Theme */
+.ai-trades-card {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.9) 50%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  overflow: hidden;
+  animation: aiGlow 8s ease-in-out infinite;
+}
+
+.ai-trades-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.05), rgba(147, 51, 234, 0.05), transparent);
+  animation: dataFlow 12s linear infinite;
+}
+
+.ai-trades-header {
+  background: linear-gradient(90deg, #1e3a8a 0%, #3b82f6 25%, #8b5cf6 50%, #3b82f6 75%, #1e3a8a 100%);
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: roboticPulse 6s ease-in-out infinite;
+  font-weight: bold;
+}
+
+.ai-trade-item {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.1) 0%, rgba(59, 130, 246, 0.05) 50%, rgba(139, 92, 246, 0.1) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  transition: all 0.3s ease;
+}
+
+.ai-trade-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.15);
+  border-color: rgba(147, 51, 234, 0.3);
+  /* Social media icons hover animation */
+  .social-icon-container:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 20px rgba(var(--primary), 0.25);
+  }
+
+  /* Mobile menu animation */
+  .mobile-menu-enter {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  
+  .mobile-menu-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+  }
+
+  /* Join us section smooth animations */
+  .join-us-backdrop {
+    backdrop-filter: blur(8px);
+  }
+}
+/* Binary chart: hide the charting library attribution link */
+.binary-chart a[href*="tradingview"] {
+  display: none !important;
+}
+
+/* Hide horizontal scrollbar on category strips */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ---------------------------------------------------------------
+   Global motion layer — smooth on 50/60/90/120Hz displays.
+   All timings are GPU-friendly (transform/opacity only).
+---------------------------------------------------------------- */
+@keyframes page-enter {
+  from { opacity: 0; transform: translate3d(0, 8px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes sheet-rise {
+  from { opacity: 0; transform: translate3d(0, 24px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes soft-pop {
+  0%   { opacity: 0; transform: scale(0.96); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.page-enter {
+  animation: page-enter 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+.sheet-rise {
+  animation: sheet-rise 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+@keyframes sheet-drop {
+  from { opacity: 0; transform: translate3d(0, -24px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.sheet-drop {
+  animation: sheet-drop 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+.soft-pop { animation: soft-pop 200ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+/* Tactile press feedback for every tappable surface */
+.press-tap { transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), opacity 140ms ease; }
+.press-tap:active { transform: scale(0.97); }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+button, a, [role="button"] {
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 160ms ease,
+              border-color 160ms ease,
+              color 160ms ease,
+              opacity 160ms ease;
+}
+button:active:not(:disabled), [role="button"]:active { transform: scale(0.97); }
+
+/* Momentum scrolling everywhere */
+.overflow-y-auto, .overflow-x-auto, .overflow-auto {
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Route change fade — opacity only so fixed overlays keep working */
+@keyframes route-fade { from { opacity: 0; } to { opacity: 1; } }
+.route-fade { animation: route-fade 220ms ease-out both; }
+
+/* Binary nav button — floating candle animation */
+@keyframes candle-float {
+  0%, 100% { transform: translateY(3px); }
+  50% { transform: translateY(-3px); }
+}
+@keyframes candle-pulse {
+  from { transform: scaleY(0.72); transform-origin: bottom; }
+  to { transform: scaleY(1.18); transform-origin: bottom; }
+}
+.nav-candles {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.nav-candle {
+  position: relative;
+  width: 7px;
+  animation: candle-float 1.8s ease-in-out infinite;
+  animation-delay: var(--delay);
+}
+.nav-candle .wick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  transform: translateX(-50%);
+  background: currentColor;
+}
+.nav-candle .body {
+  position: absolute;
+  top: 25%;
+  left: 0;
+  width: 7px;
+  height: 45%;
+  border-radius: 1px;
+  background: currentColor;
+  box-shadow: 0 0 7px currentColor;
+  animation: candle-pulse 1s ease-in-out infinite alternate;
+  animation-delay: var(--delay);
+}
+.nav-candle.green { color: #16d77f; }
+.nav-candle.red { color: #ff6b78; }

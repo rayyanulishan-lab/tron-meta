@@ -1,0 +1,34 @@
+# Roadmap
+
+- [x] Research professional mobile KYC patterns and audit the current experience
+- [x] Redesign KYC as a polished, document-specific guided flow
+- [x] Add stronger validation, upload progress, photo review, and recovery states
+- [x] Verify the complete KYC experience on mobile and desktop
+- [x] Redesign verified and pending status panels with restrained fintech styling
+- [x] Add masked verification details, approval metadata, reference, and privacy summary
+- [x] Compact the verified status panel to fit a standard mobile screen without scrolling
+- [x] Enforce AI image-quality checks before KYC submission
+- [x] Add complete admin KYC review with more-information requests
+- [x] Add safe UID copy and sharing controls
+- [x] Replace Invest with Spot Trade: buy/sell coins at live prices with 0.1% fee
+- [x] Add crypto portfolio (holdings + live PnL) to Wallet
+- [x] Show all spot buy/sell trades with UID and fee in admin panel
+- [x] Reduce Spot buy and sell fee to 0.01% without changing historical trades
+- [x] Upgrade Spot into a responsive professional terminal with live chart
+- [x] Rename user-facing Trade navigation to Spot and preserve old links
+- [x] Move Spot records into dedicated History and remove Wallet history duplication
+- [x] Refresh Wallet actions and crypto assets with the Spot visual system
+- [x] Rebuild mobile Spot as a dense exchange terminal using the supplied screenshots
+- [x] Add price-based simulated order-book volume refreshing every second
+- [x] Keep terminal motion lightweight and high-refresh-rate friendly
+- [x] Show possession for the selected coin only and make orders universal
+- [x] Add auto (limit) orders that fill automatically at a target price
+- [x] Optimize market loading, live-price rendering, route delivery, and mobile smoothness
+- [x] Make KYC selfie document-free while keeping clear-face quality checks
+- [x] Keep OTC market calm during trades (no hyper spikes, even on 5s expiries)
+- [x] Chain candles so each opens exactly at the previous candle's close
+- [x] Opposite-direction trades no longer fight; same-direction trades all follow the mode
+- [x] Admin-set win ratio per mode (10:1 up to 10:10) in the control panel
+- [x] Guarantee shaped trades settle on their decided side (no win recorded as loss)
+- [x] Keep the settling trade in its own shaping context at expiry
+- [x] Default chart timeframe 1m with 600 bars of history
