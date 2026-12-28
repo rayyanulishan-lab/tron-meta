@@ -1,73 +1,32 @@
-# Welcome to your Lovable project
+# TRON Meta
 
-## Project info
+TRON Meta is a Vite + React trading platform with Supabase authentication, storage, database logic, and Edge Functions.
 
-**URL**: https://lovable.dev/projects/e298e03a-e085-4289-b0f3-74cafa2b067a
+## Production deployment
 
-## How can I edit this code?
+This repository is prepared for Vercel:
 
-There are several ways of editing your application.
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+- SPA rewrites are included in `vercel.json`
 
-**Use Lovable**
+Add the public frontend settings from `.env.example` to the Vercel project environment variables. Never add service-role keys, admin passwords, or other private secrets to the repository or browser-exposed variables.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/e298e03a-e085-4289-b0f3-74cafa2b067a) and start prompting.
+## Backend
 
-Changes made via Lovable will be committed automatically to this repo.
+The Supabase project is represented in this repository by:
 
-**Use your preferred IDE**
+- `supabase/migrations/` for database schema, RLS, storage policies, and data fixes
+- `supabase/functions/` for deployed Edge Functions
+- `supabase/config.toml` for function JWT settings
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+The browser uses the Supabase publishable/anonymous key. Privileged operations stay inside Edge Functions.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Local checks
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm install
+npm run typecheck
+npm run build
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/e298e03a-e085-4289-b0f3-74cafa2b067a) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)

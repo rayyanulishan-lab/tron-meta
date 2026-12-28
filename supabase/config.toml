@@ -1,7 +1,91 @@
-project_id = "rfzbediklasxuakywudu"
+project_id = "psgmyooprdtgpnoywvfz"
 
-[functions]
-  [functions.auth-email-hook]
-    verify_jwt = false
-  [functions.market-feed]
-    verify_jwt = false
+[functions.auth-email-hook]
+verify_jwt = false
+
+[functions.market-feed]
+verify_jwt = false
+
+[functions.admin-api]
+verify_jwt = false
+
+[functions.admin-balance-adjustment]
+verify_jwt = true
+
+[functions.auto-complete-bot-trades]
+verify_jwt = false
+
+[functions.binary-trade]
+verify_jwt = true
+
+[functions.bot-trade]
+verify_jwt = true
+
+[functions.change-password]
+verify_jwt = true
+
+[functions.change-withdrawal-password]
+verify_jwt = true
+
+[functions.claim-investment-profit]
+verify_jwt = true
+
+[functions.clear-old-logs]
+verify_jwt = false
+
+[functions.complete-bot-trade]
+verify_jwt = false
+
+[functions.complete-bot-trade-balance]
+verify_jwt = false
+
+[functions.daily-leaderboard-update]
+verify_jwt = false
+
+[functions.daily-profit]
+verify_jwt = false
+
+[functions.expire-bot-trades]
+verify_jwt = false
+
+[functions.generate-withdrawal-password]
+verify_jwt = true
+
+[functions.get-admin-wallets]
+verify_jwt = true
+
+[functions.kyc-preflight]
+verify_jwt = true
+
+[functions.reactivate-investment]
+verify_jwt = true
+
+[functions.referral-bonus]
+verify_jwt = true
+
+[functions.referral-stats]
+verify_jwt = true
+
+[functions.request-withdrawal]
+verify_jwt = true
+
+[functions.send-deposit-approval-email]
+verify_jwt = true
+
+[functions.start-bot-trade]
+verify_jwt = true
+
+[functions.start-investment-plan]
+verify_jwt = true
+
+[functions.telegram-notify]
+verify_jwt = false
+
+[functions.update-bot-trade-result]
+verify_jwt = false
+
+[functions.verify-withdrawal-password]
+verify_jwt = true
+
+[functions.withdraw-investment]
+verify_jwt = true

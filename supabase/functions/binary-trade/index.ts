@@ -12,6 +12,7 @@ import { isExternalSymbol } from "../_shared/assets.ts";
 
 type OtcMode = "high_profit" | "high_loss" | "unpredictable";
 
+
 /** Admin-configurable wins per 10 trades, per mode. */
 const DEFAULT_RATIO: Record<OtcMode, number> = {
   high_profit: 8,

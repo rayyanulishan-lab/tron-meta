@@ -79,7 +79,7 @@ const TradingBot: React.FC<TradingBotProps> = ({ userBalance, onTradeComplete })
         .order('fake_price', { ascending: false });
 
       if (error) throw error;
-      setCoins(data || []);
+      setCoins((data || []).map(c => ({ ...c, price_change_24h: c.price_change_24h ?? 0 })));
     } catch (error) {
       console.error('Error fetching coins:', error);
     }

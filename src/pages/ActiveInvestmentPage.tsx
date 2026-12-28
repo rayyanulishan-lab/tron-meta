@@ -48,7 +48,13 @@ const ActiveInvestmentPage = () => {
       .eq('user_id', user.id)
       .in('status', ['active', 'cancelled'])
       .order('created_at', { ascending: false });
-    setInvestments(inv || []);
+    setInvestments(
+      (inv || []).map(item => ({
+        ...item,
+        tier_name: item.tier_name ?? 'Plan',
+        total_earned: Number(item.total_earned ?? 0),
+      }))
+    );
   };
 
   useEffect(() => { fetchData(); }, []);

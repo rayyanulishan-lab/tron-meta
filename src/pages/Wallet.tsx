@@ -278,7 +278,7 @@ const Wallet = () => {
                   onClick={() => navigate(`/spot?coin=${a.coin_id}&side=SELL`)}
                   className="w-full flex items-center gap-3 rounded-md px-2 py-3 text-left transition-colors hover:bg-muted/50"
                 >
-                  <AssetLogo symbol={a.coin_symbol} image={a.image} size={36} />
+                  <AssetLogo symbol={a.coin_symbol} image={a.image ?? undefined} size={36} />
                   <div className="flex-1 min-w-0">
                     <div className="text-sm font-semibold">{a.coin_symbol}</div>
                     <div className="text-[11px] text-[#8a8a8e] tabular-nums">

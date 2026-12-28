@@ -42,7 +42,13 @@ const InvestmentPlans: React.FC<InvestmentPlansProps> = ({ userBalance, onInvest
         .order('created_at', { ascending: false });
 
       if (error) throw error;
-      setActiveInvestments(data || []);
+      setActiveInvestments(
+        (data || []).map(inv => ({
+          ...inv,
+          tier_name: inv.tier_name ?? 'Plan',
+          total_earned: Number(inv.total_earned ?? 0),
+        }))
+      );
     } catch (error) {
       console.error('Error fetching investments:', error);
     }

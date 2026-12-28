@@ -39,7 +39,14 @@ const MyBotTrades: React.FC<MyBotTradesProps> = ({ userBalance, onTradeUpdate })
         .limit(10);
 
       if (error) throw error;
-      setTrades(data || []);
+      setTrades(
+        (data || []).map(t => ({
+          ...t,
+          coin_name: t.coin_name ?? 'Unknown',
+          coin_symbol: t.coin_symbol ?? '—',
+          amount: Number(t.amount ?? 0),
+        }))
+      );
     } catch (error) {
       console.error('Error fetching trades:', error);
     } finally {

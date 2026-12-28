@@ -35,7 +35,10 @@ const LeaderboardPanel = () => {
           // Re-assign ranks based on investment amount order
           const sortedData = (data || []).map((leader, index) => ({
             ...leader,
-            rank: index + 1
+            rank: index + 1,
+            country_code: leader.country_code ?? 'US',
+            country_flag: leader.country_flag ?? '',
+            investment_amount: Number(leader.investment_amount ?? 0),
           }));
           setLeaders(sortedData);
         }

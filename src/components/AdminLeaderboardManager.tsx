@@ -68,7 +68,15 @@ const AdminLeaderboardManager = () => {
         .order('rank', { ascending: true });
       
       if (error) throw error;
-      setLeaders(data || []);
+      setLeaders(
+        (data || []).map(row => ({
+          ...row,
+          country_code: row.country_code ?? 'US',
+          country_flag: row.country_flag ?? '',
+          investment_amount: Number(row.investment_amount ?? 0),
+          is_admin_edited: row.is_admin_edited ?? false,
+        }))
+      );
     } catch (error) {
       console.error('Error loading leaderboard:', error);
       toast({
